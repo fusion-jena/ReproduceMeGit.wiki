@@ -8,6 +8,8 @@ A video showing the use of ReproduceMeGit with an example is available [here]()
 
 Installation
 -------------
+Follow the pre-installation steps before running the following commands. Refer [Pre-Installtion Steps](https://github.com/fusion-jena/ReproduceMeGit/wiki/PreInstallation-Steps) Page.
+
 Setup Environment
 ```bash
 cd ReproduceMeGit
